@@ -13,6 +13,8 @@ Sie gilt für beide Fassungen:
 - Es zeigt die Buchungen so, wie sie in der Datei stehen. Fehler in der Datei werden nicht automatisch erkannt oder korrigiert.
 - Es hilft beim Ansehen und Prüfen. Das Buchhaltungsprogramm und die Prüfung durch das Steuerbüro ersetzt es nicht.
 - **Vorsicht beim Weitergeben:** Die Fassung mit Daten enthält echte Namen und Beträge. Zum Weitergeben ist die leere Vorlage gedacht.
+- 
+![Dashboard Framework](Screenshot 1.png)
 
 ## Öffnen
 
